@@ -113,12 +113,6 @@ Planned enhancements include:
 
 
 
-## 🛠️ **Support**
-
-For queries or contributions, contact:
-📧 **[modimayank@gmail.com](mailto:modimayank@gmail.com)**
-
-
 
 ## ⚖️ **License**
 
